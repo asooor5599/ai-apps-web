@@ -5,7 +5,7 @@
   "display": "standalone",
   "background_color": "#1F6B4F",
   "theme_color": "#1F6B4F",
-  "description": "تطبيق مركز تحكم احترافي لمتجر الهدف لمراقبة وإدارة أتمتة n8n وفتح لوحات التحكم المختلفة بسهولة من الهاتف.",
+  "description": "تطبيق مركز تحكم احترافي لمتجر الهدف لمراقبة وإدارة أتمتة n8n وفتح لوحات التحكم داخلياً مع تسجيل الدخول التلقائي مع دعم الويب والأندرويد.",
   "orientation": "portrait",
   "prefer_related_applications": false,
   "icons": [
