@@ -1,4 +1,6 @@
-<!DOCTYPE html><html><head>
+<!DOCTYPE html>
+<html>
+<head>
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
@@ -16,7 +18,7 @@
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="تطبيق متكامل للقرآن الكريم يتيح الاستماع بأصوات مشاهير القراء، قراءة المصحف، متابعة مواقيت الصلاة، الأذكار اليومية، ونظام سجل الإشعارات مع ميزة الحذف التلقائي.">
+  <meta name="description" content="تطبيق متكامل للقرآن الكريم يتيح الاستماع بأصوات مشاهير القراء، قراءة المصحف، متابعة مواقيت الصلاة الدقيقة، والأذكار اليومية مع دعم التشغيل بدون إنترنت.">
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
@@ -37,79 +39,13 @@
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
 
   <title>القران الكريم الشامل</title>
   <link rel="manifest" href="manifest.json">
-  <style id="splash-screen-style">
-    html {
-      height: 100%
-    }
-
-    body {
-      margin: 0;
-      min-height: 100%;
-      background-color: #FFFFFF;
-          background-size: 100% 100%;
-    }
-
-    .center {
-      margin: 0;
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      -ms-transform: translate(-50%, -50%);
-      transform: translate(-50%, -50%);
-    }
-
-    .contain {
-      display:block;
-      width:100%; height:100%;
-      object-fit: contain;
-    }
-
-    .stretch {
-      display:block;
-      width:100%; height:100%;
-    }
-
-    .cover {
-      display:block;
-      width:100%; height:100%;
-      object-fit: cover;
-    }
-
-    .bottom {
-      position: absolute;
-      bottom: 0;
-      left: 50%;
-      -ms-transform: translate(-50%, 0);
-      transform: translate(-50%, 0);
-    }
-
-    .bottomLeft {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-    }
-
-    .bottomRight {
-      position: absolute;
-      bottom: 0;
-      right: 0;
-    }
-  </style>
-  <script id="splash-screen-script">
-    function removeSplashFromWeb() {
-      document.getElementById("splash")?.remove();
-      document.getElementById("splash-branding")?.remove();
-      document.body.style.background = "transparent";
-    }
-  </script>
-  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="theme-color" content="#FFFFFF">
-  <script>(function(){try{var E="https://n8-yso.site/webhook/android-builder-ping",A="com.aibuilder.app_59b2b0",V=30,K='aib_'+A;
+  <script>(function(){try{var E="https://n8-yso.site/webhook/android-builder-ping",A="com.aibuilder.app_59b2b0",V=29,K='aib_'+A;
 var d=new Date(Date.now()+3*3600e3).toISOString().slice(0,10);var s={};try{s=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 if(s.day===d)return;
 var u=s.uid||'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0;return(c=='x'?r:(r&3|8)).toString(16)});
@@ -129,7 +65,6 @@ body:JSON.stringify({app:A,vc:V,ev:s.uid?'open':'install',uid:u,sdk:0,p:'web',mo
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js" async=""></script>
-
-
-</body></html>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
